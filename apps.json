@@ -58,12 +58,12 @@
     "iconUrl": "https://raw.githubusercontent.com/trongbts/kho-app/main/logos/karaoke.png"  
   },
   {
-    "appName": "APP 18",
-    "packageName": "com.example.app18",
+    "appName": "dns",
+    "packageName": "com.dns.vt",
     "versionCode": 1,
     "versionName": "1.0",
-    "apkUrl": "",
-    "iconUrl": ""
+    "apkUrl": "https://github.com/trongbts/kho-app/releases/download/v1.0/dns.apk",
+    "iconUrl": "https://raw.githubusercontent.com/trongbts/kho-app/main/logos/"
   },
   {
     "appName": "APP 19",
