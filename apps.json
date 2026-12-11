@@ -66,12 +66,12 @@
     "iconUrl": "https://raw.githubusercontent.com/trongbts/kho-app/main/logos/"
   },
   {
-    "appName": "Máp phím",
+    "appName": "Máp phím youtube",
     "packageName": "com.key.vn",
     "versionCode": 1,
     "versionName": "1.0",
     "apkUrl": "https://github.com/trongbts/kho-app/releases/download/v1.0/map_key.apk",
-    "iconUrl": ""
+    "iconUrl": "https://raw.githubusercontent.com/trongbts/kho-app/main/logos/"
   },
   {
     "appName": "APP 20",
