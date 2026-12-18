@@ -9,6 +9,14 @@
     "iconUrl": "https://raw.githubusercontent.com/trongbts/kho-app/main/logos/app-googletv-ytb.png"
   },
   {
+    "appName": "YOUTUBE Ko QC",
+    "packageName": "com.youtube.tv",
+    "versionCode": 2,
+    "versionName": "1.0",
+    "apkUrl": "https://github.com/trongbts/kho-app/releases/download/v1.0/00Youtube.66.Ko.QC.apk",
+    "iconUrl": "https://raw.githubusercontent.com/trongbts/kho-app/main/logos/app-googletv-ytb.png"  
+  },
+  {
     "appName": "Chợ Ứng Dụng DLStore",
     "packageName": "com.dinhlap.dlstore",
     "versionCode": 2,
