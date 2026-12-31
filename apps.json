@@ -96,5 +96,21 @@
     "versionName": "1.0",
     "apkUrl": "https://github.com/trongbts/kho-app/releases/download/v1.0/hkara.apk",
     "iconUrl": "https://raw.githubusercontent.com/trongbts/kho-app/main/logos/"
+  },
+  {
+    "appName": "Bar",
+    "packageName": "com.example.bar",
+    "versionCode": 1,
+    "versionName": "1.0",
+    "apkUrl": "https://github.com/trongbts/kho-app/releases/download/v1.0/bar.apk",
+    "iconUrl": "https://raw.githubusercontent.com/trongbts/kho-app/main/logos/"
+  },
+  {
+    "appName": "hkara",
+    "packageName": "com.example.hkara",
+    "versionCode": 1,
+    "versionName": "1.0",
+    "apkUrl": "https://github.com/trongbts/kho-app/releases/download/v1.0/hkara.apk",
+    "iconUrl": "https://raw.githubusercontent.com/trongbts/kho-app/main/logos/"
   }
 ]
